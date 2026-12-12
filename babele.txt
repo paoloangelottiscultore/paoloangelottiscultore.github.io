@@ -1,0 +1,2 @@
+or copy and paste this html code:
+<a href="http://www.218ac.it/babele" target="_blank"><img src="http://218ac.it/lobabele.jpg" border="0"></a>
